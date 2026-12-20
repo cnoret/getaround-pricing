@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Analysis-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Gradient%20Boosting-F7931E?logo=scikitlearn&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **How long should a car rest between two rentals, and what should it cost per day?** On 21,310 Getaround rentals, a 60-minute minimum gap prevents **70% of late-return conflicts** while blocking only **2.0% of rentals**. A gradient boosting model prices a car within **€10.7 on average**, less than half the error of a median-price baseline (€23.5). Delivered as a Streamlit dashboard and a FastAPI prediction service.
 
@@ -172,4 +172,4 @@ The script runs from any folder, prints the cross-validated and holdout metrics 
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MITNC-1.0 (MIT + No Claude), see [LICENSE](LICENSE).
